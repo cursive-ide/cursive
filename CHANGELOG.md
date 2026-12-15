@@ -4,6 +4,33 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 
+## 2026.5.0-eap1 - 2026-12-15
+
+### Added
+
+- Feature request: generate stubs for unimplemented protocol and interface functions [\#778](https://github.com/cursive-ide/cursive/issues/778)
+
+### Fixed
+
+- clj-kondo can keep reporting an unresolved var after an external edit [\#3118](https://github.com/cursive-ide/cursive/issues/3118)
+- Inline exception messages are truncated [\#3039](https://github.com/cursive-ide/cursive/issues/3039)
+- Cannot invoke "com.intellij.openapi.wm.ToolWindow.getContentManager()" because "tool_window" is null [\#2874](https://github.com/cursive-ide/cursive/issues/2874)
+- Attempting to call unbound fn: #'cursive.inspections/register-inspection-problem [\#2854](https://github.com/cursive-ide/cursive/issues/2854)
+- Inline Binding with Parinfer breaks code [\#2802](https://github.com/cursive-ide/cursive/issues/2802)
+- Issues when import monorepos with Deps [\#2753](https://github.com/cursive-ide/cursive/issues/2753)
+- Leiningen Checkout dependency makes original Project unusable [\#2715](https://github.com/cursive-ide/cursive/issues/2715)
+- Failing tests not surfaced in idea 2022.3.1 with Cursive 1.12.2-eap1-2021.3 [\#2634](https://github.com/cursive-ide/cursive/issues/2634)
+- Error handling response - class java.lang.IllegalArgumentException for stdout in go blocks [\#2603](https://github.com/cursive-ide/cursive/issues/2603)
+- Rename with Parinfer eliminates whitespace unnecessarily [\#2544](https://github.com/cursive-ide/cursive/issues/2544)
+- Socket REPL printing is broken inside futures/etc [\#2434](https://github.com/cursive-ide/cursive/issues/2434)
+- StackOverflowError when indexing file containing a large number of namespaced maps [\#2207](https://github.com/cursive-ide/cursive/issues/2207)
+- Remote disconnects quietly [\#2132](https://github.com/cursive-ide/cursive/issues/2132)
+- Formatting messes up arglists with parinfer [\#1724](https://github.com/cursive-ide/cursive/issues/1724)
+- REPL becomes unresponsive, won't launch [\#1616](https://github.com/cursive-ide/cursive/issues/1616)
+- Auto indent messes us code with parinfer and schema's defn [\#1387](https://github.com/cursive-ide/cursive/issues/1387)
+- Attempting to call unbound fn: #'plugin.inspections.unused/unused-requires [\#627](https://github.com/cursive-ide/cursive/issues/627)
+- REPL reconnection happens on the EDT [\#553](https://github.com/cursive-ide/cursive/issues/553)
+
 ## 2026.4.1 - 2026-11-05
 
 ### Fixed
